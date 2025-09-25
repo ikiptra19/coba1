@@ -1,0 +1,297 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+}
+
+/* === Navbar === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #005fa3;
+  color: #fff;
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: top 0.3s;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.company {
+  font-weight: bold;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+.hamburger {
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 220px;
+  height: 100%;
+  background: #003f6c;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: left 0.3s;
+  z-index: 999;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+/* Banner */
+.banner {
+  margin-top: 60px;
+  background: linear-gradient(120deg, #005fa3, #007acc);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Main content */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #005fa3;
+  border-left: 5px solid #ffd700;
+  padding-left: 10px;
+}
+
+.highlight {
+  background: #eaf2fb;
+  border-left: 5px solid #005fa3;
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Struktur Organisasi */
+.org-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.org-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.org-card {
+  background: #eaf2fb;
+  border: 1px solid #cddbe9;
+  border-radius: 8px;
+  padding: 15px;
+  min-width: 180px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* Galeri */
+.galeri {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.galeri img {
+  height: 160px;
+  width: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #005fa3;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ffd700;
+  color: #005fa3;
+}
+
+/* Footer */
+footer {
+  background: #2192e2;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  border-top: 4px solid #ffd700;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  main {
+    padding: 15px;
+  }
+  .galeri img {
+    width: 180px;
+    height: 120px;
+  }
+}
+/* Style Bagian Kontak */
+.kontak {
+  background-color: #3d94b1; /* warna gelap seperti gambar */
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+.kontak h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.kontak ul {
+  list-style: none;
+  padding: 0;
+}
+
+.kontak li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.kontak i {
+  color: #fff;
+  font-size: 18px;
+}
+
+.kontak a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.kontak a:hover {
+  text-decoration: underline;
+}
+/* Gunakan Font Awesome */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
+
+.contact-icons {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 26px;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover efek */
+.icon:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Warna khusus tiap platform */
+.whatsapp { background: #25D366; }
+.instagram { 
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, 
+              #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+.youtube { background: #FF0000; }
+.gmail { background: #EA4335; }
+.phone { background: #34A853; }
+.maps { background: #4285F4; } /* Google Maps biru */
+
+/* Responsive kecil */
+@media (max-width: 480px) {
+  .icon {
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+  }
+}
